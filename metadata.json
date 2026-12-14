@@ -1,0 +1,8 @@
+{
+  "name": "iPhone Liquid Glass",
+  "description": "iPhone uslubidagi Dynamic Island, bo'limlarga o'tish paneli va Liquid Glass interfeysi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
